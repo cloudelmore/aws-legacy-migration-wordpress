@@ -1,8 +1,8 @@
-# Legacy System Migration to AWS: WordPress on EC2
+# WordPress on AWS EC2: Build, Backup and Restore Test
 
-Migrating a company's legacy web application to AWS. The target environment is provisioned with Terraform, the LAMP stack (Linux, Apache, MySQL, PHP) is built by hand on an Ubuntu EC2 instance, and WordPress is deployed as the site platform. The project ends with a database dump and restore test that simulates moving existing data onto the new server.
+A lab that builds the target server for a future WordPress migration. Terraform creates the AWS resources, and I built the LAMP stack (Linux, Apache, MySQL, PHP) by hand on an Ubuntu EC2 instance. It ends with a database dump and restore test on the same server.
 
-Migration strategy: **Rehost** ("lift and shift"). The application moves to cloud infrastructure with its architecture unchanged.
+**What this is not:** a completed migration. No existing site was moved here from another system. The restore test practices one part of that work. If a legacy site were moved to this design, the strategy would be **rehost** ("lift and shift").
 
 ## Architecture
 
